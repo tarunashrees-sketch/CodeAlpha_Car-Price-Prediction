@@ -1,2 +1,2 @@
 # CodeAlpha_Car-Price-Prediction
-Predicting car prices using Python and machine learning by analyzing factors such as brand, model, mileage, fuel type, and vehicle age.
+This project focuses on predicting car prices using Python and machine learning techniques. It involves data preprocessing, exploratory data analysis (EDA), and building predictive models to estimate car prices based on various vehicle features.
